@@ -4,6 +4,10 @@
 
 A third-party MCP server: Enable all IDEs to access Claude Code Skills capabilities.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/sim-xia-skill-cortex-server).
+
 ## Features / 特性
 
 - **Skill Discovery & Indexing / 技能发现与索引**: Automatically scan and index SKILL.md files from multiple sources / 自动扫描和索引来自多个来源的 SKILL.md 文件
